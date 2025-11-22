@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.css": "/KachiTechboss/Demo-cryptoapp/static/css/main.e95006a9.css",
-    "main.js": "/KachiTechboss/Demo-cryptoapp/static/js/main.a7663c5e.js",
-    "index.html": "/KachiTechboss/Demo-cryptoapp/index.html",
-    "main.e95006a9.css.map": "/KachiTechboss/Demo-cryptoapp/static/css/main.e95006a9.css.map",
-    "main.a7663c5e.js.map": "/KachiTechboss/Demo-cryptoapp/static/js/main.a7663c5e.js.map"
+    "main.css": "/Demo-cryptoapp/static/css/main.e95006a9.css",
+    "main.js": "/Demo-cryptoapp/static/js/main.a7663c5e.js",
+    "index.html": "/Demo-cryptoapp/index.html",
+    "main.e95006a9.css.map": "/Demo-cryptoapp/static/css/main.e95006a9.css.map",
+    "main.a7663c5e.js.map": "/Demo-cryptoapp/static/js/main.a7663c5e.js.map"
   },
   "entrypoints": [
     "static/css/main.e95006a9.css",
